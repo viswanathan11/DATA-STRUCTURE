@@ -1,5 +1,3 @@
-
-
 class TreeNode{
     int data;
     TreeNode left,right;
